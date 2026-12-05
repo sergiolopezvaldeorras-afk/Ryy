@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space_grotesk.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/plus_jakarta_sans.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/jetbrains_mono.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --bg-obsidian: #090e14;
+    --surface-obsidian: #101822;
+    --surface-variant: #182330;
+    --surface-high: #212f40;
+    --border-obsidian: #2a3b4f;
+    --cyber-cyan: #00e5ff;
+    --cyber-cyan-container: #003640;
+    --on-cyber-cyan: #002026;
+    --signal-emerald: #00e676;
+    --signal-emerald-container: #00391d;
+    --amber-pulse: #ffb300;
+    --amber-pulse-container: #3e2800;
+    --coral-alert: #ff5252;
+    --coral-alert-container: #450b0e;
+    --text-primary: #f0f6fc;
+    --text-secondary: #9fb0c3;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #090e14;
+    color: #f0f6fc;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: "Space Grotesk", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.font-sans-ui {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-hud {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
